@@ -20,6 +20,7 @@ const projectImages: Record<string, string> = {
   ai4contracts: "/assets/ai4contracts/contracts-list-page.webp",
   schedbee: "/assets/schedbee/booking-schedbee.webp",
   "rentalgaadi-management": "/assets/rentalgaadi/userfront-hero.png",
+  "sqiril-copilot": "/assets/sqiril/home.webp",
   musoclef: "/assets/musoclef/courses-list.webp",
   indoqatar: "/assets/indoqatar/home-1.webp",
 };

@@ -15,6 +15,7 @@ export type Project = {
   github: string;
   demo: string;
   note: string;
+  hidden: boolean;
   content: string;
 };
 
@@ -33,9 +34,11 @@ const allProjects: Project[] = Object.entries(projectFiles)
       github: str(data.github),
       demo: str(data.demo),
       note: str(data.note),
+      hidden: str(data.hidden).toLowerCase() === "true",
       content,
     };
   })
+  .filter((p) => !p.hidden)
   .sort((a, b) => a.order - b.order);
 
 export function getAllProjects(): Project[] {

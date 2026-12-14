@@ -1,5 +1,6 @@
 ---
 order: 1
+hidden: true
 title: u2ube Frames — AI Video Studio for Explainers, Lessons & Tutorials
 company: Personal Project
 duration: Ongoing
